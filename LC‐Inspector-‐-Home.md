@@ -6,13 +6,14 @@
 
 
 ##### Table of Contents  
-[1. Features](#headers)   
-[2. Usage](#headers)  
+[1. Description](#headers)
+[2. Features](#headers)   
+[3. Usage](#headers)  
 [User-interface](#headers)  
 [Running from source](#headers)  
-[3. Installation](#headers)  
-[4. Contributing](#headers)  
-[5. Licensing](#headers)
+[4. Installation](#headers)  
+[5. Contributing](#headers)  
+[6. Licensing](#headers)
 
 <a name="headers"/>
 
