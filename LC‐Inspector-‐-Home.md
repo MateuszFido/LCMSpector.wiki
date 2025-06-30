@@ -1,8 +1,27 @@
-# LC-Inspector 🔍
+[![License: MIT](https://img.shields.io/badge/License-MIT_License-green)](https://mit-license.org/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.13990448.svg)](https://doi.org/10.5281/zenodo.13990448)
+[![Tests](https://github.com/MateuszFido/LC-Inspector/actions/workflows/ci.yml/badge.svg)](https://github.com/MateuszFido/LC-Inspector/actions/workflows/ci.yml)
 
-LC-Inspector is an open-source application for analyzing targeted mass spectrometry data.
+![LC-Inspector Logo](https://github.com/MateuszFido/LC-Inspector/blob/gui-redesign/resources/logo.png?raw=true)
+
+
+##### Table of Contents  
+[1. Features](#headers)   
+[2. Usage](#headers)  
+- [User-interface](#headers)  
+- [Running from source](#headers)  
+[3. Installation](#headers)  
+[4. Contributing](#headers)  
+[5. Licensing](#headers)
+
+<a name="headers"/>
 
 ***
+
+## Description  🔍
+LC-Inspector is an open-source application for analyzing targeted mass spectrometry data. 
+
+It allows you to process raw mass spectrometry and/or chromatography files and look for a set of compounds or peaks, trace their intensities, graph and export them (also the raw data), check with databases via MS/MS, and quantify using calibration standards.
 
 ## ✨ Features
 * Trace compounds in raw mass spec data
@@ -16,8 +35,14 @@ LC-Inspector is an open-source application for analyzing targeted mass spectrome
 * Easy UI, works on Windows and macOS > 
 ***
 
+![LC-Inspector-demo](https://github.com/user-attachments/assets/c17d30d3-6bea-4692-ad7d-6d9d82322201)
+
+
 
 ## ⛯ Usage
+
+### User-interface
+
 LC-Inspector simplifies the MS analysis process to only a few steps: 
 
 1. Drag and drop your mass spectrometry files into the main window 
@@ -35,11 +60,32 @@ LC-Inspector simplifies the MS analysis process to only a few steps:
 
 The user can upload and process the data entirely locally on their machine. No need to register an account anywhere or upload to external websites or web servers.
 
-##  Installation 
+### Running from source 
+
+1.  Clone the repository or download the compressed version and unpack
+2.  Install Python 3.12 or later
+3.  Navigate to the folder containing `main.py` in the terminal
+4.  Install dependencies listed in `requirements.txt` using `pip3 install -r requirements.txt`
+5.  Prepare the input data
+6.  Run the script via `main.py` using `python3 main.py`
+
+## 💽 Installation 
 
 Binaries are distributed for Windows and macOS, published under [Releases](https://github.com/MateuszFido/LC-Inspector/releases).
 
+*   On Windows, if you encounter a warning, go to `Windows Defender -> Protection history -> LC-Inspector`, find the LC-Inspector entry, and click `Restore`. If the warning "Windows protected your PC" appears, click `More info` and `Run anyway`.
+*   On MacOS, you can remove the app from quarantine by running the following command: `xattr -d com.apple.quarantine /path/to/app.app`
 
-## Licensing 
+## 🙋 Contributing
 
-LC-Inspector is distributed under the MIT license and available free of charge. Contributions are welcome! Please open a pull request or leave an issue if you would like to contribute to its development. 
+If you have an idea to improve LC-Inspector, don't hesitate to let me know -- any and all contributions are very welcome! 
+
+There are two main ways to contribute: 
+* opening an issue: describe feature(s) you would like to see or any bugs or problems you encountered: please enclose your exact system configuration and attach the log file (app.log) 
+* opening a pull request with your suggested code changes 
+
+## 📋 Licensing 
+
+LC-Inspector is distributed under the MIT license and available free of charge. 
+
+LC-Inspector makes use of the MoNA database libraries for MS/MS spectra comparison, which are distributed under the CC BY 4.0 License <https://creativecommons.org/licenses/by/4.0/>. No changes are made to the content of the libraries.
