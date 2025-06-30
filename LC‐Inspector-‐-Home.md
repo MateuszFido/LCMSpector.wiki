@@ -6,7 +6,7 @@
 
 
 ##### Table of Contents  
-[1. Description](#headers)
+[1. Description](#headers)  
 [2. Features](#headers)   
 [3. Usage](#headers)  
 [User-interface](#headers)  
