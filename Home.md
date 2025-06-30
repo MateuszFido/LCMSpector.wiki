@@ -11,3 +11,5 @@ Sections:
 3. Defining your own ion lists 
 4. Debugging: accessing the log file
 5. Quantifying with LC-Inspector 
+
+If you have any trouble using LC-Inspector, found a bug or would like to propose a new feature, don't hesitate to write an **Issue** under the [Issues](https://github.com/MateuszFido/LC-Inspector/issues) tab! 
