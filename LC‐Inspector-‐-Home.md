@@ -33,6 +33,13 @@ LC-Inspector simplifies the MS analysis process to only a few steps:
 5. Verify the structure of your compounds with MS/MS database matching
 6. Quantify based on MS and/or chromatography data
 
-LC-Inspector is distributed under the MIT license and available free of charge. 
+The user can upload and process the data entirely locally on their machine. No need to register an account anywhere or upload to external websites or web servers.
 
-The user can upload and process the data entirely locally on their machine by specifying the desired mass-to-charge ratios of the targeted compound ions and simply clicking “Process”. It allows for the processing of multiple files simultaneously, freely modifying and exporting graphs in real time, and calculating compound concentrations based on calibration standards.
+##  Installation 
+
+Binaries are distributed for Windows and macOS, published under [Releases](https://github.com/MateuszFido/LC-Inspector/releases).
+
+
+## Licensing 
+
+LC-Inspector is distributed under the MIT license and available free of charge. Contributions are welcome! Please open a pull request or leave an issue if you would like to contribute to its development. 
