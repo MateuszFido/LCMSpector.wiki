@@ -1,1 +1,11 @@
 Welcome to the LC-Inspector wiki!
+
+This wiki contains short tutorials and user guides for analyzing, graphing, and exporting data with LC-Inspector.
+
+Sections: 
+
+1. Converting vendor formats (.RAW, .d, .hdf5, .txt) files to .mzML 
+2. Using LC-MS, MS Only and LC Only modes 
+3. Defining your own ion lists 
+4. Debugging: accessing the log file
+5. Quantifying with LC-Inspector 
