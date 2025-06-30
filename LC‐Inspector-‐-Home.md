@@ -2,6 +2,8 @@
 
 LC-Inspector is an open-source application for analyzing targeted mass spectrometry data.
 
+***
+
 ## ✨ Features
 * Trace compounds in raw mass spec data
 * Analyze and process LC/GC spectra 
@@ -33,4 +35,4 @@ LC-Inspector simplifies the MS analysis process to only a few steps:
 
 LC-Inspector is distributed under the MIT license and available free of charge. 
 
-The user can upload and process the data entirely locally on their machine by specifying the desired mass-to-charge ratios of the targeted compound ions and simply clicking “Process”. It allows for the processing of multiple files simultaneously, freely modifying and exporting graphs in real time, and calculating compound concentrations based on calibration standards. We show the versatility and applicability of LC-Inspector to different kinds of mass spectrometry data by analyzing a series of publicly available datasets from various samples recorded on instruments from multiple vendors and by different research teams.
+The user can upload and process the data entirely locally on their machine by specifying the desired mass-to-charge ratios of the targeted compound ions and simply clicking “Process”. It allows for the processing of multiple files simultaneously, freely modifying and exporting graphs in real time, and calculating compound concentrations based on calibration standards.
