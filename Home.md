@@ -2,7 +2,7 @@ Welcome to the LC-Inspector wiki!
 
 ![LC-Inspector Logo](https://github.com/MateuszFido/LC-Inspector/blob/gui-redesign/resources/logo.png?raw=true)
 
-This wiki contains short tutorials and user guides for analyzing, graphing, and exporting data with LC-Inspector.
+This wiki contains short user guides and tutorials for analyzing, graphing, and exporting data with LC-Inspector.
 
 Sections: 
 
