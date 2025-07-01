@@ -59,7 +59,8 @@ Example:
 The MS Only mode requires mzML files as input and simplifies the analysis to only tracing ions within the mass spectometry data. 
 The chromatogram is then substituted by the Total Ion Current (TIC). 
 
-If the file includes ion mobility scans, they are going to be treated as chromatography files instead of the TIC, because this is how most vendor algorithms save IMS data. 
+> [!TIP]
+> If the file includes ion mobility scans, they are going to be treated as chromatography files instead of the TIC.
 
 Example:
 <p align="center">
