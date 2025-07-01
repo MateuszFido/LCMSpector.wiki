@@ -41,6 +41,7 @@ The usage is straightforward:
 <p align="center">
 <img src="https://github.com/user-attachments/assets/6557643e-6ecd-4b94-a936-c50912de6505" />
 </p>
+
 # 
 
 In the future, support for other open file formats (.txt, .hdf5, mzXML, etc.) is also planned.
