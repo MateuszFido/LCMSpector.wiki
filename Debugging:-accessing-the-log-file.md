@@ -1,4 +1,4 @@
-As of the date of writing, LC-Inspector is still in its "alpha" phase and developed by only one person, and so it contains many bugs and missing features. For debugging, it's helpful to be able to retrace the state of 
+As of the date of writing, LC-Inspector is still in its "alpha" phase and developed by only one person, and so it contains many bugs and missing features. For debugging, it's helpful to be able to retrace the state of the application, along with any function calls made at the time the bug occurred. 
 
 Any bugs and warnings are logged into a log file, `app.log`. Depending on the platform, this file is present in either the folder `_internal` (Windows) or inside the .app package (macOS). 
 
