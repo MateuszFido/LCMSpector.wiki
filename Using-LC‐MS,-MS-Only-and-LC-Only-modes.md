@@ -1,7 +1,7 @@
 LC-Inspector can be used to analyze mass spectrometry data (MS Only), chromatography data (LC/GC Only), or both at the same time (LC/GC-MS).
 
 Jump to section:  
-[LC/GC-MS](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes#ms-only)  
+[LC/GC-MS](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes#lc/gc-ms)  
 [MS Only](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes#ms-only)  
 [LC Only](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes#lc-only)  
 
