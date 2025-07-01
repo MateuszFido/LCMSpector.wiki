@@ -7,7 +7,7 @@ This wiki contains short user guides and tutorials for analyzing, graphing, and 
 Sections: 
 
 1. [Converting vendor formats (RAW, d, hdf5, txt) to mzML](https://github.com/MateuszFido/LC-Inspector/wiki/Converting-vendor-formats-(.RAW,-.hdf5,-.d,-.txt)-to-.mzML)
-2. [Using the LC/GC-MS, MS Only and LC/GC Only modes](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS,-MS-Only-and-LC-Only-modes)
+2. [Using the LC/GC-MS, MS Only and LC/GC Only modes](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS,-MS-Only-and-LC-Only-modes) 
 3. Defining your own ion lists 
 4. Debugging: accessing the log file
 5. Quantifying with LC-Inspector 
