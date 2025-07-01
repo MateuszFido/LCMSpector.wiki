@@ -15,6 +15,9 @@ This short tutorial shows how to convert proprietary formats into mzML that can 
 
 You can download ProteoWizard's executable (of which MSConvert is a part) [here](https://proteowizard.sourceforge.io/download.html). There are binaries available for Windows and a Dockerized version for Linux. 
 
+On Windows you need the [.NET Framework 4.7.2](https://dotnet.microsoft.com/download/thank-you/net472) (or newer), for newer Windows versions it should be already installed.
+
+
 The usage is straightforward:
 
 1. Launch MSConvert
@@ -28,8 +31,6 @@ The usage is straightforward:
 4. Choose your Output format: `mzML` and in the `Extension` field type: .mzml
 
 * (optional) if you know the exact content of the files you're converting and want to include SIM (single ion monitoring, MS1) and/or SRM (single reaction monitoring, MS2) scans, select those options now, apply peak picking filters, sum scans, etc. -- none of this is necessary for LC-Inspector, though
-
-On Windows you need the [.NET Framework 4.7.2](https://dotnet.microsoft.com/download/thank-you/net472) (or newer), for newer Windows versions it should be already installed.
 
 5. Click Start to start the conversion
 
