@@ -1,5 +1,11 @@
 LC-Inspector can be used to analyze mass spectrometry data (MS Only), chromatography data (LC/GC Only), or both at the same time (LC/GC-MS).
 
+Jump to section:  
+[LC/GC-MS](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes/_edit#ms-only)  
+[MS Only](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes/_edit#ms-only)  
+[LC Only](https://github.com/MateuszFido/LC-Inspector/wiki/Using-LC%E2%80%90MS%2C-MS-Only-and-LC-Only-modes/_edit#lc-only)  
+
+
 As not everyone makes use of the chromatography data when running LC-MS or GC-MS, and similarly not everyone runs their chromatography coupled to an MS, LC-Inspector was designed with this flexibility in mind. 
 
 The modes can be changed with a combo box on the Upload tab. 
@@ -14,7 +20,7 @@ Channel	UV_VIS_1                                |
                                                 |
 Injection Information:                          |
 Data Vault	ChromeleonLocal                 |
-Sequence	example-sequence-name           |  This part is entirely skipped
+Sequence	example-sequence-name           |  This part is skipped
 Name            example-sample-name             |
 ...                                             |
 Chromatogram Data:                              |
@@ -44,7 +50,22 @@ The output consists of 4 panels:
 * the extracted ion chromatograms of the traced compounds (MS intensity over retention time)
 
 Example: 
+<p align="center">
+<img src="https://github.com/user-attachments/assets/cdbf9488-a75f-431d-b619-f07b3a8dbe47" width="800" height="525" />
+</p>
 
-![LC-Inspector-demo](https://github.com/user-attachments/assets/cdbf9488-a75f-431d-b619-f07b3a8dbe47)
+# MS Only
 
+The MS Only mode requires mzML files as input and simplifies the analysis to only tracing ions within the mass spectometry data. 
+The chromatogram is then substituted by the Total Ion Current (TIC). 
 
+If the file includes ion mobility scans, they are going to be treated as chromatography files instead of the TIC, because this is how most vendor algorithms save IMS data. 
+
+Example:
+<p align="center">
+<img src="https://github.com/user-attachments/assets/b450b0d8-b347-44fe-8287-cef47f06aa7e" width="800" height="525" />
+</p>
+
+# LC Only
+
+TODO
