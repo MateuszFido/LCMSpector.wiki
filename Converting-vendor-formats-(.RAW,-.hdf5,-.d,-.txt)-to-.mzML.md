@@ -22,7 +22,9 @@ The usage is straightforward:
 
 1. Launch MSConvert
 
-![Screenshot 2025-07-01 at 13 43 42](https://github.com/user-attachments/assets/59a82c53-fe00-42ef-951c-d19b5194fc8e)
+<p align="center">
+<img src="https://github.com/user-attachments/assets/59a82c53-fe00-42ef-951c-d19b5194fc8e" width="800" height"525" />
+</p>
 
 2. Browse to the files that you want to convert, select them, click `Add`.
 
@@ -36,8 +38,9 @@ The usage is straightforward:
 
 6. ✨ You can now use the converted mzML files as input to LC-Inspector and other open-source mass spectrometry tools!
 
-![MS-convert-demo](https://github.com/user-attachments/assets/6557643e-6ecd-4b94-a936-c50912de6505)
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/6557643e-6ecd-4b94-a936-c50912de6505" />
+</p>
 # 
 
 In the future, support for other open file formats (.txt, .hdf5, mzXML, etc.) is also planned.
