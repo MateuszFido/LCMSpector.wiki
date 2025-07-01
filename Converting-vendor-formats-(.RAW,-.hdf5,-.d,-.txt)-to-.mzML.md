@@ -36,6 +36,8 @@ The usage is straightforward:
 
 6. ✨ You can now use the converted mzML files as input to LC-Inspector and other open-source mass spectrometry tools!
 
+![MS-convert-demo](https://github.com/user-attachments/assets/6557643e-6ecd-4b94-a936-c50912de6505)
+
 # 
 
 In the future, support for other open file formats (.txt, .hdf5, mzXML, etc.) is also planned.
