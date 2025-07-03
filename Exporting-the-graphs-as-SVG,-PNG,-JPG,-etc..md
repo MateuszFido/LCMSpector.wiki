@@ -4,11 +4,11 @@ The plot options window can be opened by right-clicking any plot in LC-Inspector
 
 There are multiple ways of editing and exporting the data:
 
-1. Copying to system clipboard
-2. Exporting as a file
-3. Exporting as a matplotlib window 
-4. Exporting the data as CSV 
-
+[1. Copying to system clipboard](https://github.com/MateuszFido/LC-Inspector/wiki/Exporting-the-graphs-as-SVG%2C-PNG%2C-JPG%2C-etc./_edit#copying-to-system-clipboard)  
+[2. Exporting as a file](https://github.com/MateuszFido/LC-Inspector/wiki/Exporting-the-graphs-as-SVG%2C-PNG%2C-JPG%2C-etc./_edit#exporting-as-a-file)  
+[3. Exporting as a matplotlib window](https://github.com/MateuszFido/LC-Inspector/wiki/Exporting-the-graphs-as-SVG%2C-PNG%2C-JPG%2C-etc./_edit#exporting-as-a-matplotlib-window)  
+[4. Exporting the data as CSV](https://github.com/MateuszFido/LC-Inspector/wiki/Exporting-the-graphs-as-SVG%2C-PNG%2C-JPG%2C-etc./_edit#exporting-the-data-as-csv) 
+ 
 ## Copying to system clipboard
 
 You can easily copy a graph directly to clipboard using the export interface.
