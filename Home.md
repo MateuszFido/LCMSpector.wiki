@@ -11,6 +11,6 @@ Sections:
 3. [Defining your own ion lists](https://github.com/MateuszFido/LC-Inspector/wiki/Defining-ion-lists)
 4. [Debugging: accessing the log file](https://github.com/MateuszFido/LC-Inspector/wiki/Debugging:-accessing-the-log-file)
 5. [Exporting the graphs/data as SVG, PNG, JPG, etc.](https://github.com/MateuszFido/LC-Inspector/wiki/Exporting-the-graphs-as-SVG,-PNG,-JPG,-etc.)
-6. Quantification with LC-Inspector 
+6. [Quantitation](https://github.com/MateuszFido/LC-Inspector/wiki/Quantitation)
 
 If you have any trouble using LC-Inspector, found a bug or would like to propose a new feature, don't hesitate to write an **Issue** under the [Issues](https://github.com/MateuszFido/LC-Inspector/issues) tab! 
