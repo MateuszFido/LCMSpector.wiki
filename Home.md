@@ -12,5 +12,6 @@ Sections:
 4. [Debugging: accessing the log file](https://github.com/MateuszFido/LC-Inspector/wiki/Debugging:-accessing-the-log-file)
 5. [Exporting the graphs/data as SVG, PNG, JPG, etc.](https://github.com/MateuszFido/LC-Inspector/wiki/Exporting-the-graphs-as-SVG,-PNG,-JPG,-etc.)
 6. [Quantitation](https://github.com/MateuszFido/LC-Inspector/wiki/Quantitation)
+7. [Data processing and error handling flow chart](https://github.com/MateuszFido/LC-Inspector/docs/processing_pipeline.md)
 
 If you have any trouble using LC-Inspector, found a bug or would like to propose a new feature, don't hesitate to write an **Issue** under the [Issues](https://github.com/MateuszFido/LC-Inspector/issues) tab! 
